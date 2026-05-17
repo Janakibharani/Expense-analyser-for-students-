@@ -93,7 +93,7 @@ class _ChatExpenseScreenState
           "${i + 1}. ₹${r.amount} – ${r.purpose}\n";
     }
 
-    _bot(summary + "\nShall I save this?");
+    _bot("$summary\nShall I save this?");
   }
 
   void _showConfirmation(ChatExpenseResult r) {

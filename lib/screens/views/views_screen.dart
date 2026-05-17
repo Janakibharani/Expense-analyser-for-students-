@@ -515,7 +515,7 @@ class _ViewsScreenState extends State<ViewsScreen> {
                 ],
               ),
             );
-          }).toList(),
+          }),
         ],
       );
     }).toList(),

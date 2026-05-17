@@ -39,7 +39,7 @@ class ExpenseApp extends StatelessWidget {
         builder: (context, child) {
           return MediaQuery(
             data: MediaQuery.of(context).copyWith(
-              textScaleFactor: 1.0,
+              textScaler: TextScaler.linear(1.0),
             ),
             child: child!,
           );

@@ -101,27 +101,39 @@ class VoiceIntelligenceEngine {
     if (_contains(text, [
       "tea","coffee","snack","food","hotel",
       "restaurant","canteen","lunch","dinner"
-    ])) return ExpenseCategory.food;
+    ])) {
+      return ExpenseCategory.food;
+    }
 
     if (_contains(text, [
       "bus","train","auto","uber","ola","travel","ticket"
-    ])) return ExpenseCategory.travel;
+    ])) {
+      return ExpenseCategory.travel;
+    }
 
     if (_contains(text, [
       "recharge","data","jio","airtel","mobile"
-    ])) return ExpenseCategory.mobile;
+    ])) {
+      return ExpenseCategory.mobile;
+    }
 
     if (_contains(text, [
       "book","college","school","exam","fees"
-    ])) return ExpenseCategory.education;
+    ])) {
+      return ExpenseCategory.education;
+    }
 
     if (_contains(text, [
       "medical","doctor","hospital","clinic","pharmacy"
-    ])) return ExpenseCategory.health;
+    ])) {
+      return ExpenseCategory.health;
+    }
 
     if (_contains(text, [
       "mall","shopping","store"
-    ])) return ExpenseCategory.shopping;
+    ])) {
+      return ExpenseCategory.shopping;
+    }
 
     return null;
   }

@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import '../../db/app_database.dart';
-import '../../models/transaction_model.dart';
 
 enum TrendFilter { day, week, month, year }
 enum AnalysisFilter { day, week, month, year }
